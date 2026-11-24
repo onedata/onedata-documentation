@@ -35,7 +35,7 @@ scenes to the Onepanel service deployed in that cluster. You still work in the
 unified Onezone interface, which only serves the UI files. Onepanel contacts
 Onezone in the background to validate your credentials, so it does not need a
 separate account for you. Your access is governed by your cluster membership and
-privileges (see [Managing access to the administration panel][1]).
+privileges (see [Managing access to the administration panel][]).
 
 ![screen-onepanel-hosted][]
 
@@ -86,8 +86,7 @@ Do not confuse the `root` account with the `admin` user. A Onezone deployment
 creates a special `admin` user whose password initially equals the Onezone
 emergency passphrase, but it can be changed independently. This is an ordinary
 Onezone user account with privileges assigned to it, unlike `root`, which is not a
-Onezone user. See
-[Administrative privileges][2] for details.
+Onezone user. See [Administrative privileges][] for details.
 :::
 
 #### Changing the emergency interface passphrase
@@ -123,10 +122,6 @@ emergency passphrase always grants full management rights to the cluster.
 
 [cluster members]: configuration/cluster-members.md
 
-[docker-compose]: ./installation.md
-
-[managing certificates]: ./configuration/web-certificate.md
-
 [Configuration]: ./configuration/cluster-members.md
 
 [REST API]: ./configuration/rest-api.md
@@ -135,12 +130,16 @@ emergency passphrase always grants full management rights to the cluster.
 
 [Membership model]: ../../user-guide/groups-memberships.md#membership-model-overview
 
+[Managing access to the administration panel]: #managing-access-to-the-administration-panel
+
+[docker-compose]: ./installation.md
+
+[managing certificates]: ./configuration/web-certificate.md
+
+[Administrative privileges]: ../administrative-privileges.md#the-default-admin-user
+
 [screen-onepanel-hosted]: ../../../images/admin-guide/onezone/administration-panel/onepanel-hosted.png
 
 [screen-onepanel-emergency-login]: ../../../images/admin-guide/onezone/administration-panel/onepanel-emergency-login.png
 
 [screen-change-emergency-passphrase]: ../../../images/admin-guide/onezone/administration-panel/change-emergency-passphrase.png
-
-[1]: #managing-access-to-the-administration-panel
-
-[2]: ../administrative-privileges.md#the-default-admin-user

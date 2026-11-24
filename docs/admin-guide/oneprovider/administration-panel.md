@@ -37,7 +37,7 @@ scenes to the Onepanel service deployed in that cluster. You still work in the
 unified Onezone interface, which only serves the UI files. Onepanel contacts
 Onezone in the background to validate your credentials, so it does not need a
 separate account for you. Your access is governed by your cluster membership and
-privileges (see [Managing access to the administration panel][1]).
+privileges (see [Managing access to the administration panel][]).
 
 ![screen-onepanel-hosted][]
 
@@ -116,14 +116,6 @@ emergency passphrase always grants full management rights to the cluster.
 
 [cluster members]: configuration/cluster-members.md
 
-[graphical wizard]: ./installation/graphical-wizard.md
-
-[managing certificates]: ./configuration/web-certificate.md
-
-[storage backends]: ./configuration/storage-backends.md
-
-[supporting spaces]: ./configuration/space-support.md
-
 [Configuration]: ./configuration/cluster-members.md
 
 [REST API]: ./configuration/rest-api.md
@@ -132,10 +124,18 @@ emergency passphrase always grants full management rights to the cluster.
 
 [Membership model]: ../../user-guide/groups-memberships.md#membership-model-overview
 
+[Managing access to the administration panel]: #managing-access-to-the-administration-panel
+
+[graphical wizard]: ./installation/graphical-wizard.md
+
+[managing certificates]: ./configuration/web-certificate.md
+
+[storage backends]: ./configuration/storage-backends.md
+
+[supporting spaces]: ./configuration/space-support.md
+
 [screen-onepanel-hosted]: ../../../images/admin-guide/oneprovider/administration-panel/onepanel-hosted.png
 
 [screen-onepanel-emergency-login]: ../../../images/admin-guide/oneprovider/administration-panel/onepanel-emergency-login.png
 
 [screen-change-emergency-passphrase]: ../../../images/admin-guide/oneprovider/administration-panel/change-emergency-passphrase.png
-
-[1]: #managing-access-to-the-administration-panel
