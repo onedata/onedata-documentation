@@ -40,7 +40,7 @@ module.exports = {
         collapsable: true,
         children: [
           '/user-guide/quickstart',
-          '/user-guide/overview',
+          '/user-guide/user-web-interface',
           '/user-guide/account-management',
           '/user-guide/groups-memberships',
           '/user-guide/spaces',
@@ -89,6 +89,7 @@ module.exports = {
           '/admin-guide/overview',
           '/admin-guide/architecture',
           '/admin-guide/upgrades-and-compatibility',
+          '/admin-guide/administrative-privileges',
           '/admin-guide/demo-mode',
           {
             title: 'Oneprovider',
@@ -98,7 +99,7 @@ module.exports = {
               // TODO VFS-11766 we need a landing page for oz and op (like overview)
               // TODO VFS-11766 when it's there, adjust docs-topic-aliases.js (homepage)
               '/admin-guide/oneprovider/prerequisites',
-              { 
+              {
                 title: 'Installation / deployment',
                 collapsable: true,
                 path: '/admin-guide/oneprovider/installation/overview',
@@ -163,7 +164,6 @@ module.exports = {
                   '/admin-guide/onezone/configuration/user-management',
                   '/admin-guide/onezone/configuration/cluster-members',
                   '/admin-guide/onezone/configuration/gui-settings',
-                  '/admin-guide/onezone/configuration/admin-privileges',
                   '/admin-guide/onezone/configuration/rest-api',
                   '/admin-guide/onezone/configuration/data-discovery',
                   '/admin-guide/onezone/configuration/handle-services',
