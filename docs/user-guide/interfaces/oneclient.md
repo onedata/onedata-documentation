@@ -177,6 +177,8 @@ This feature can be controlled using 2 command line options:
   operation will return `Operation not supported` error. The only exception
   is when the file is not accessible due to incorrect permissions on the
   storage, in such case the file will be accessed using proxy I/O mode.
+  Do not use this option with a [read-only storage backend][] — Oneclient
+  accesses it only in the Proxy I/O mode, so every read fails.
 
 ::: tip NOTE
 Oneclient will be able to use direct I/O to a storage only if connected
@@ -727,6 +729,8 @@ access, as they will be able to access any Onedata volume created on this host.
 [invite user]: ../spaces.md#invite-a-user
 
 [direct-io]: #direct-io-and-proxy-io-modes
+
+[read-only storage backend]: ../../admin-guide/oneprovider/configuration/storage-backends.md#read-only
 
 [oneprovider-domain]: ../providers.md#provider-domain
 

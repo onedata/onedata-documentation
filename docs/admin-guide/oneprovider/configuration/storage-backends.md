@@ -82,11 +82,22 @@ admin decides that it should be perceived as read-only. However, if the storage 
 read-only (prevents making any changes), `Readonly` **must** be enabled for correct
 operation of the Oneprovider service.
 
-If you wish to use [Oneclient in Direct I/O mode][18] on a read-only storage, remember to
-pass the `--force-direct-io` option to the Oneclient application. Additionally, on
-**POSIX-compatible storage backends**, the mount-point must be **passed manually**.
-Consult Oneclient's documentation for [`--force-direct-io`][18] and [`--override`][19]
-options.
+Files in the space may have content that the read-only storage backend lacks, e.g. because
+a user has created or modified them using another provider. When a user reads such content,
+Oneprovider fetches it from another provider supporting the space, without storing it on
+the read-only storage backend. If no other provider can serve the content, the read fails.
+
+Oneclient always reads files from a read-only storage backend in the [proxy I/O mode][18],
+even if it can access the storage backend directly. Do not use the `--force-direct-io`
+option — with this option, every read from a read-only storage backend fails with the
+`Operation not supported` error.
+
+::: warning
+If you enable the `Readonly` option on a storage backend that is already in use, remount
+all Oneclient instances that were using it. Until then, they may still access the storage
+backend directly. As a result, they may return outdated content without any error, and
+still write to files opened before the change.
+:::
 
 ### LUMA feed
 
@@ -169,8 +180,6 @@ Refer to the linked API documentation for detailed information and examples.
 [17]: storage-import.md#storage-configuration-for-auto-import
 
 [18]: ../../../user-guide/interfaces/oneclient.md#direct-io-and-proxy-io-modes
-
-[19]: ../../../user-guide/interfaces/oneclient.md#overriding-storage-helper-parameters
 
 [20]: luma.md
 
